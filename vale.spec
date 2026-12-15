@@ -1,5 +1,5 @@
 Name:          vale
-Version:       3.28.1
+Version:       3.29.0
 Release:       1%{?dist}
 Summary:       A syntax-aware, command-line linter for prose.
 License:       MIT
@@ -46,6 +46,7 @@ chmod -x LICENSE README.md
 %{_bindir}/%{name}
 
 %changelog
+* Tue Dec 15 2026 - daobrien@redhat.com - 3.29.0-1
 * Tue Nov 24 2026 - daobrien@redhat.com - 3.28.1-1
 - 8afba90 feat: Read Markdoc
 - bafdfdb feat: Read reStructuredText and AsciiDoc in process
